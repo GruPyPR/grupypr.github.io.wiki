@@ -21,49 +21,49 @@ Com esta definição do cliente:
 
 Hoje gerenciamos tudo de forma manual e a solicitação de corridas é feita via telefone.
 
-A primeira característica desejável e gerenciar o cadastro de nossos clientes.
-A segunda e gerenciar zonas de entregas e o calculo dos valores.
-A terceira é permitir que seus clientes possam solicitar serviços  de entrega via interface web.
-A quarta é disponibilizar uma API rest para integração com sistemas de terceiros.
+* A primeira característica desejável e gerenciar o cadastro de nossos clientes.
+* A segunda e gerenciar zonas de entregas e o calculo dos valores.
+* A terceira é permitir que seus clientes possam solicitar serviços  de entrega via interface web.
+* A quarta é disponibilizar uma API rest para integração com sistemas de terceiros.
 
 
 E está foi a definição da equipe:
 ---------------------------------
 
-Utilizar Python 3 e Django.
-Licenciar com GPL3.
-Usar Github para gerenciar todo o projeto.
-Usar travis como CI.
-Escrever testes com pytest.
-Para API rest usar django-rest-framework.
+* Utilizar Python 3 e Django.
+* Licenciar com GPL3.
+* Usar Github para gerenciar todo o projeto.
+* Usar travis como CI.
+* Escrever testes com pytest.
+* Para API rest usar django-rest-framework.
 
 
 O que fizemos:
 --------------
 
-Criamos uma organização no github chamada GruPyPR.
-Criamos um repositório chamado cwbmess.
-Escrevemos a primeira tarefa https://github.com/GruPyPR/cwbmess/issues/1.
-Fizemos um push para demostrar o flow de trabalho com github para o Rafael.
-Criamos um pull request também demostrar o flow de trabalho com github para o Rafael.
+* Criamos uma organização no github chamada GruPyPR.
+* Criamos um repositório chamado cwbmess.
+* Escrevemos a primeira tarefa https://github.com/GruPyPR/cwbmess/issues/1.
+* Fizemos um push para demostrar o flow de trabalho com github para o Rafael.
+* Criamos um pull request também demostrar o flow de trabalho com github para o Rafael.
 
 
 Próximos passos:
 ----------------
 
-Arrumar mais membros para equipe.
-Criar um projeto para continuar com a migração da tradução do Django do repositório do django-brasil para o transifex.
-Criar um projeto para atualizar o site do django-brasil.
-Achar uma pylady para fundar PyLadies-PR.
+* Arrumar mais membros para equipe.
+* Criar um projeto para continuar com a migração da tradução do Django do repositório do django-brasil para o transifex.
+* Criar um projeto para atualizar o site do django-brasil.
+* Achar uma pylady para fundar PyLadies-PR.
 
 
 Quem pode participar?
 ---------------------
 
-Quem não sabe Python.
-Quem não sabe Django.
-Quem quer trazer outros projetos para o grupo.
-Quem quer apenas bater um papo tomar uma cerveja/refri/cafe/água.
+* Quem não sabe Python.
+* Quem não sabe Django.
+* Quem quer trazer outros projetos para o grupo.
+* Quem quer apenas bater um papo tomar uma cerveja/refri/cafe/água.
 
 Todos são bem vindos!
 

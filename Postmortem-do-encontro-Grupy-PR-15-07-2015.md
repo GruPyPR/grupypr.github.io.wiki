@@ -84,7 +84,7 @@ Apoio:
 
 Queremos agradecer a ajuda dos badass que proveram o espaço, cervejas e salgadinhos para o encontro.
 
-http://www.titansgroup.com.br/
-http://aldeiaco.com.br/
-http://curitibamessenger.com.br/
-https://github.com/FreeBrewers
+* http://www.titansgroup.com.br/
+* http://aldeiaco.com.br/
+* http://curitibamessenger.com.br/
+* https://github.com/FreeBrewers

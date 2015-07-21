@@ -25,6 +25,11 @@ Encontros passados (Postmortem)
 
 * [Aldeia coworking 15/07/2015](https://github.com/GruPyPR/encontros/wiki/Postmortem-do-encontro-Grupy-PR-15-07-2015)
 
+Projetos
+--------
+
+* [cwbmess](https://github.com/GruPyPR/cwbmess) - Aplicação web para entregas usando bicicletas.
+
 Documentação
 ------------
 

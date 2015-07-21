@@ -5,6 +5,12 @@ Quem somos?
 
 Grupo de usuários Python do estado do Paraná.
 
+Próximo evento
+--------------
+
+* [Garagem hacker 29/07/2015](http://www.meetup.com/pt/GruPy-PR/)
+
+
 O que fazemos?
 --------------
 
@@ -13,12 +19,7 @@ Disseminamos a linguagem Python para comunidade.
 Como Fazemos?
 ------------
 
-Através de projetos que buscam envolver o maior numero de pessoas.
-
-Próximos eventos
-----------------
-
-* [Garagem hacker 29/07/2015](http://www.meetup.com/pt/GruPy-PR/)
+Através de projetos e encontros que buscam envolver o maior numero de pessoas.
 
 Encontros passados (Postmortem)
 -------------------------------

@@ -1,6 +1,3 @@
-Encontros wiki
-==============
-
 Wiki sobre nossos encontros, informações e documentação do grupo.
 
 Quem somos?

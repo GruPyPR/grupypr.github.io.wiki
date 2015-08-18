@@ -10,7 +10,7 @@ Tivemos um publico de 11 pessoas, fotos e lista dos presentes no [meetup](http:/
 O que fizemos:
 --------------
 
-* Tivemos a apresentação PyLadies-Curitiba e sobre o workshop Django girls feito pela ladie Vanessa Romankiv.
+* Tivemos a apresentação PyLadies-Curitiba e sobre o workshop Django girls feito pela lady Vanessa Romankiv.
 * Também tivemos uma apresentação do framework [web2py](http://www.web2py.com/) feita pelo Fabiano Engler Neto.
 
 

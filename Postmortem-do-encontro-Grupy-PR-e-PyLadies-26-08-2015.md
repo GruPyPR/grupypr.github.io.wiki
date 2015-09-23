@@ -5,7 +5,7 @@ Olá,
 
 Tivemos o quarto encontro e pretendemos continuar uma agenda quinzenal com o próximo marcado para o dia 09/09/2015.
 
-Tivemos um publico de 11 pessoas, fotos e lista dos presentes no [meetup](http://www.meetup.com/GruPy-PR/events/224423214/)
+Tivemos um publico de 11 pessoas, fotos e lista dos presentes no [meetup](http://www.meetup.com/GruPy-PR/events/224632839/)
 
 O que fizemos:
 --------------
